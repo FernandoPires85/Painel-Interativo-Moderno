@@ -1,0 +1,81 @@
+/* Reset Básico e Herança (Aula 08) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Solução Profissional (Aula 10) */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9; /* Hexadecimal */
+    color: #333;
+}
+
+/* Flexbox na Navbar (Aula 11 e 12) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: rgba(44, 62, 80, 0.9); /* RGBA com Opacidade (Aula 09) */
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li { margin-left: 20px; }
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s; /* Transição Suave (Aula 12) */
+}
+
+.nav-links a:hover { color: #3498db; }
+
+/* Layout Principal com Flexbox (Aula 11) */
+.container {
+    display: flex;
+    flex-wrap: wrap; /* Permite quebra de linha para responsividade */
+    padding: 40px 5%;
+    gap: 20px;
+}
+
+/* Box Model Aplicado (Aula 10) */
+.card {
+    flex: 2; /* Ocupa 2 partes do espaço */
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 5px solid #3498db;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.sidebar {
+    flex: 1; /* Ocupa 1 parte do espaço */
+    background: hsl(210, 20%, 90%); /* Modelo HSL (Aula 09) */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Responsividade: Media Queries (Aula 14) */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column; /* No celular, os itens ficam um sob o outro */
+    }
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Estilos para Manipulação via JS */
+.card-alternativo {
+    background-color: #2ecc71;
+    color: white;
+    border-left-color: #27ae60;
+}
